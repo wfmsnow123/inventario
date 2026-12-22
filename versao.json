@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versao": "1.1",
-  "url": "https://github.com/wfmsnow123/inventario/releases/download/v1.1/inventario-1.1.apk",
-  "notas": "Tema escuro, data digitada, várias unidades na mesma compra e atualização dentro do app."
+  "versionCode": 3,
+  "versao": "1.2",
+  "url": "https://github.com/wfmsnow123/inventario/releases/download/v1.2/inventario-1.2.apk",
+  "notas": "Janelas sem animação, data começa vazia, dia além do fim do mês vai para o último dia e o vencimento mostra o nome do mês."
 }
