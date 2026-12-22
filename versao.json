@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versao": "1.2",
-  "url": "https://github.com/wfmsnow123/inventario/releases/download/v1.2/inventario-1.2.apk",
-  "notas": "Janelas sem animação, data começa vazia, dia além do fim do mês vai para o último dia e o vencimento mostra o nome do mês."
+  "versionCode": 4,
+  "versao": "1.3",
+  "url": "https://github.com/wfmsnow123/inventario/releases/download/v1.3/inventario-1.3.apk",
+  "notas": "Visual novo: menu inferior com botão +, cartão Hoje, agenda de vencimentos, lista de compras, categorias editáveis, receitas com quantidades e verificação de atualização mais confiável."
 }
